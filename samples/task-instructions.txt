@@ -1,0 +1,4 @@
+You are preparing a concise handover note for an on-call engineer.
+Use only the supplied operational context. Do not invent an owner or a cause.
+Include the first checks, retry limit, rollback condition, and any unresolved question.
+Keep the answer practical and direct.
