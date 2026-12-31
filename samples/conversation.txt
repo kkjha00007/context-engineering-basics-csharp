@@ -1,0 +1,6 @@
+User: We have a failed order after yesterday's release. What should the on-call engineer check?
+Assistant: Start with the order ID and correlation ID, then check application logs and the dead-letter queue.
+User: Decision: We will follow the documented retry limit and will not replay messages until the root cause is understood.
+User: The overnight handover owner is still unknown.
+User: Open question: Who is covering the overnight handover?
+User: Please give the on-call engineer a short, practical answer.
