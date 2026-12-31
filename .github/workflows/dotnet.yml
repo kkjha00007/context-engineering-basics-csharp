@@ -1,0 +1,24 @@
+name: .NET CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Restore
+        run: dotnet restore ContextEngineering.sln
+      - name: Build
+        run: dotnet build ContextEngineering.sln --no-restore --configuration Release
+      - name: Test
+        run: dotnet test ContextEngineering.sln --no-build --configuration Release --verbosity normal
