@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContextEngineering.Demo", "src/ContextEngineering.Demo/ContextEngineering.Demo.csproj", "{A5B22A20-8F1D-4C3A-8F91-2E90B25B1A11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContextEngineering.Tests", "tests/ContextEngineering.Tests/ContextEngineering.Tests.csproj", "{B6C33B31-9F2E-4D4B-9A02-3F01C36C2B22}"
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {A5B22A20-8F1D-4C3A-8F91-2E90B25B1A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {A5B22A20-8F1D-4C3A-8F91-2E90B25B1A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {A5B22A20-8F1D-4C3A-8F91-2E90B25B1A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {A5B22A20-8F1D-4C3A-8F91-2E90B25B1A11}.Release|Any CPU.Build.0 = Release|Any CPU
+  {B6C33B31-9F2E-4D4B-9A02-3F01C36C2B22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {B6C33B31-9F2E-4D4B-9A02-3F01C36C2B22}.Debug|Any CPU.Build.0 = Release|Any CPU
+  {B6C33B31-9F2E-4D4B-9A02-3F01C36C2B22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {B6C33B31-9F2E-4D4B-9A02-3F01C36C2B22}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal
